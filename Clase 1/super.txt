@@ -2,7 +2,3 @@ bananas
 manzanas
 pan
 galletitas
-
-palta
-naranja
-melon
